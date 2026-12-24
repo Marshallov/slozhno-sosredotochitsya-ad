@@ -1,4 +1,26 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --font: 'IBM Plex Mono', monospace;
+  --inset: 10px;
+  --screen-min: 668px;
+  --section-gap: 50px;
+  --content-margin: 40px;
+  --headline-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
+
+@media (width >= 768px) {
+  :root {
+    --inset: 20px;
+    --screen-min: 1024px;
+    --section-gap: 80px;
+    --content-margin: 60px;
+    --column: 1fr 2fr;
+    --headline-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --screen-min: 768px;
+    --column: repeat(3, 1fr);
+  }
+}
